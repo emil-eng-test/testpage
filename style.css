@@ -135,3 +135,34 @@ body {
   .sidenav {padding-top: 15px;}
   .sidenav a {font-size: 18px;}
 }
+
+
+/* Side-by-side paragraphs */
+.paragraph-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+
+.paragraph-column {
+    flex: 1;
+    min-width: 0;
+}
+
+.paragraph-column h2 {
+    font-size: 24px;
+}
+
+.paragraph-column p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Stack columns on smaller screens */
+@media screen and (max-width: 600px) {
+    .paragraph-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
