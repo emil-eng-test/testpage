@@ -166,3 +166,15 @@ body {
         gap: 10px;
     }
 }
+
+/* Display equations */
+.MathJax[display="true"] {
+    margin: 30px 0 !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+/* Inline equations */
+.MathJax {
+    color: #252525;
+}
