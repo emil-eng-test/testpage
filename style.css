@@ -218,3 +218,129 @@ body {
     font-family: inherit;
 }
 
+
+/* =========================
+   Mobile responsiveness
+   ========================= */
+
+@media screen and (max-width: 600px) {
+
+    /* General */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Topbar */
+    .topbar {
+        height: 55px;
+        padding: 0 15px;
+    }
+
+    .sitename {
+        font-size: 17px;
+    }
+
+    .pagename {
+        font-size: 14px;
+    }
+
+    /* Sidebar */
+    .sidenav {
+        position: fixed;
+        top: 55px;
+        left: 0;
+        width: 100%;
+        height: auto;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        padding: 5px;
+        background: #C5C0B5;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .sidenav a {
+        font-size: 12px;
+        padding: 10px 8px;
+        text-align: center;
+    }
+
+    /* Main content */
+    .content {
+        margin-left: 0;
+        margin-top: 110px;
+        padding: 20px 18px;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Main heading */
+    .content h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+
+    /* Section headings */
+    .content h2 {
+        font-size: 24px;
+        margin-top: 30px;
+        margin-bottom: 12px;
+    }
+
+    /* Subheadings */
+    .content h3 {
+        font-size: 19px;
+        margin-top: 25px;
+    }
+
+    /* Paragraphs */
+    .content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .content small {
+        font-size: 12px;
+    }
+
+    /* Paragraph columns */
+    .paragraph-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .paragraph-column {
+        width: 100%;
+    }
+
+    .paragraph-column h2 {
+        font-size: 22px;
+    }
+
+    .paragraph-column p {
+        font-size: 16px;
+    }
+
+    /* Code box */
+    .code-box pre {
+        padding: 12px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .code-header {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    /* Math equations */
+    .MathJax[display="true"] {
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
